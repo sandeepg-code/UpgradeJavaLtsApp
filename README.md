@@ -1,8 +1,8 @@
 # ☕ Modern Java Guide: Java 8 to Java 27
 
-![Java Versions](https://shields.io)
-![Latest Release](https://shields.io)
-![Focus](https://shields.io)
+**Java Versions | Latest Release | Focus**
+
+
 
 A structured architectural and technical reference for senior backend engineering interviews. Rather than focusing solely on syntax changes, this guide highlights **architectural shifts in concurrency, memory management, JVM internals, and API design** across key Long-Term Support (LTS) milestones (**Java 8, 11, 17, 21, and 25**) through the latest feature release (**Java 27**).
 
