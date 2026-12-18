@@ -6,19 +6,13 @@ A structured architectural and technical reference for senior backend engineerin
 🗺️ Milestone Roadmap
 
 
-Version	Release Type	Core Architectural Theme
-Java 8
-	LTS	Functional programming, Streams, & async pipelines
-Java 9 – 11
-	LTS	JPMS modularity, type inference (var), & native HTTP/2
-Java 12 – 17
-	LTS	Data-oriented programming (record, sealed) & low-latency GCs
-Java 18 – 21
-	LTS	Project Loom (Virtual Threads), Pattern Matching, & Generational ZGC
-Java 22 – 25
-	LTS	Scoped Values, Stream Gatherers, FFM API, & AOT startup optimization
-Java 26 – 27
-	Feature	Compact Object Headers, HTTP/3, Post-Quantum TLS, & JFR redaction
+Version			Release Type	Core Architectural Theme
+Java 8				LTS			Functional programming, Streams, & async pipelines
+Java 9 – 11			LTS			JPMS modularity, type inference (var), & native HTTP/2
+Java 12 – 17		LTS			Data-oriented programming (record, sealed) & low-latency GCs
+Java 18 – 21		LTS			Project Loom (Virtual Threads), Pattern Matching, & Generational ZGC
+Java 22 – 25		LTS			Scoped Values, Stream Gatherers, FFM API, & AOT startup optimization
+Java 26 – 27		Feature		Compact Object Headers, HTTP/3, Post-Quantum TLS, & JFR redaction
 
 
 1. Java 8 (LTS) — The Functional & Async Foundation
